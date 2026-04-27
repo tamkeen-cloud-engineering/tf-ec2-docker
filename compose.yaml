@@ -9,7 +9,7 @@ services:
     ports:
       - "3001:3001"
     volumes:
-      - uptime-kuma-data:/app/data
+      - uptime_kuma_data:/app/data
 
   # Flame Dashboard
   flame-dashboard:
@@ -47,7 +47,7 @@ services:
       - filebrowser_config:/config
 
 volumes:
-  uptime-kuma-data:
+  uptime_kuma_data:
   flame_data:
   dozzle_data:
   filebrowser_data:
